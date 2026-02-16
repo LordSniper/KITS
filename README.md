@@ -23,18 +23,21 @@ Wähle im Installations-Fenster den Modus, der zu deinem Szenario passt:
 **Für wen?** Schüler, die zu Hause lernen, oder wenn kein Netzwerk vorhanden ist.
 - **Was passiert?** Alles (Spiel & Datenbank) läuft auf einem einzigen Computer.
 - **Starten**: Einfach Doppelklick auf `StartKITS.bat`.
+- **Verbinden**: Gib im Browser (Chrome/Firefox/Edge)`localhost:5137` ein.
 
 ### 2. Server (Lehrer-PC)
 **Für wen?** Den Computer vorne im Klassenraum oder einen zentralen Schulserver.
 - **Was passiert?** Dieser PC speichert alle Fortschritte der Schüler. Er fungiert als "Zentrale".
-- **Wichtig**: Notiere dir die IP-Adresse dieses PCs (wird oft im Setup angezeigt oder kann über `ipconfig` ermittelt werden).
+- **Wichtig**: Notiere dir die IP-Adresse dieses PCs (wird oft im Setup angezeigt oder kann über WIN-Taste & "cmd" eingeben, dann `/ipconfig` eingeben, ermittelt werden).
 - **Starten**: Doppelklick auf `StartKITS.bat`.
+- **Verbinden**: Gib im Browser (Chrome/Firefox/Edge)`localhost:5137` ein.
 
 ### 3. Client (Schüler-PC)
 **Für wen?** Die Laptops oder PCs der Schüler im Computerraum.
 - **Was passiert?** Das Spiel läuft lokal, aber alle Daten werden zum Lehrer-PC (Server) geschickt.
 - **Setup**: Der Assistent fragt dich nach der **IP-Adresse des Lehrer-Servers**. Gib diese dort ein.
 - **Starten**: Doppelklick auf `StartKITS.bat`.
+- **Verbinden**: Gib im Browser (Chrome/Firefox/Edge) die IP-Adresse des Lehrer-PCs ein.
 
 ---
 
